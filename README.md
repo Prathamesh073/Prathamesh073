@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Prathamesh 👋
 
-<!--
-**Prathamesh073/Prathamesh073** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech student interested in software development, data analytics, and AI.
 
-Here are some ideas to get you started:
+Currently learning:
+- Python
+- JavaScript
+- Web Development
+- Generative AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects I've built:
+- Intelligent Stock Predictor
+- PDF Converter
+- Number Guessing Game
+- Rock Paper Scissors Game
+
+Currently working on improving my development skills and building more real-world projects.
+
+Connect with me on LinkedIn:
+https://www.linkedin.com/in/prathamesh-dhole-192b13261/
